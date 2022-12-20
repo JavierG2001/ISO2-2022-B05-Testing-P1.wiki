@@ -122,12 +122,58 @@ Anio | Mes | Día | Bisiesto
 -1 | 12 | 22 | Error
 -1 | 0 | 25 | Error
 -1 | 12 | 2 | Error
--1 | 01 | 7 | Error
+-1 | 01 | 7  | Error
 -1 | 04 | 14 | Error
 
 ## 7) COBERTURA DE DECISIONES.
 
+Primera decisión (comprobación datos en el constructor)
+
+A | B | C | A OR B OR C
+-- | -- | -- | --
+0 | 0 | 0 | 0
+0 | 0 | 1 | 1
+0 | 1 | 0 | 1
+0 | 1 | 1 | 1
+1 | 0 | 0 | 1
+1 | 0 | 1 | 1
+1 | 1 | 0 | 1
+1 | 1 | 1 | 1
+
+Segunda decisión
+
+A | B | B’ | A AND B’
+-- | -- | -- | --
+0 | 0 | 1 | 0
+0 | 1 | 0 | 0
+1 | 0 | 1 | 1
+1 | 1 | 0 | 0
+
+Tercera decisión
+
+A | B | C | A AND B AND C
+-- | -- | -- | --
+0 | 0 | 0 | 0
+0 | 0 | 1 | 0
+0 | 1 | 0 | 0
+0 | 1 | 1 | 0
+1 | 0 | 0 | 0
+1 | 0 | 1 | 0
+1 | 1 | 0 | 0
+1 | 1 | 1 | 1
+
 ## 8) COBERTURA MC/DC.
+
+Primera decisión (comprobación datos en el constructor)
+
+![image](https://user-images.githubusercontent.com/92792838/208781503-e7df9357-3547-49fa-9c81-e4bc7734c3ef.png)
+
+Segunda decisión
+
+![image](https://user-images.githubusercontent.com/92792838/208781422-40df8861-722d-4ad3-bb66-3ab726f78ee8.png)
+
+Tercera decisión
+![image](https://user-images.githubusercontent.com/92792838/208781367-16d69e1f-4a01-46ff-9077-fb9b2f7dd305.png)
 
 ## 9) COMENTE LOS RESULTADOS DEL NÚMERO DE LOS CASOS DE PRUEBAS CONSEGUIDOS EN LOS APARTADOS 4, 5 Y 6 ¿QUÉ PODRÍA DECIRSE ALGO DE LA COBERTURA ALCANZADA?
 
