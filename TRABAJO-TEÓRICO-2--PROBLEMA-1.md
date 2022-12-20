@@ -84,7 +84,7 @@ Anio | Mes | Día | Bisiesto
 2001 | 08 | 0 | False
 2001 | 09 | 13 | False
 2001 | 12 | 2 | False
-2006 | 12 | 18 | Error
+2006 | 12 | 18 | False
 2006 | 01 | 22 | False
 2006 | 04 | 25 | True
 2006 | 01 | 7 | True
@@ -99,7 +99,7 @@ Anio | Mes | Día | Bisiesto
 2020 | 05 | 13 | False
 2020 | 08 | 2 | True
 2020 | 09 | 7 | False
-2020 | 12 | 14 | Error
+2020 | 12 | 14 | True
 2020 | 0 | 18 | False
 2020 | 12 | 22 | True
 2607 | 04 | 7 | False
@@ -113,17 +113,17 @@ Anio | Mes | Día | Bisiesto
 2607 | 0 | 22 | True
 2607 | 12 | 25 | True
 2607 | 01 | 2 | False
--1 | 05 | 0 | True
--1 | 01 | 13 | False
+-1 | 05 | 0 | Error
+-1 | 01 | 13 | Error
 -1 | 04 | 2 | Error
--1 | 05 | 7 | False
--1 | 08 | 14 | True
--1 | 09 | 18 | True
--1 | 12 | 22 | True
--1 | 0 | 25 | False
--1 | 12 | 2 | False
--1 | 01 | 7 | False
--1 | 04 | 14 | False
+-1 | 05 | 7 | Error
+-1 | 08 | 14 | Error
+-1 | 09 | 18 | Error
+-1 | 12 | 22 | Error
+-1 | 0 | 25 | Error
+-1 | 12 | 2 | Error
+-1 | 01 | 7 | Error
+-1 | 04 | 14 | Error
 
 ## 7) COBERTURA DE DECISIONES.
 
