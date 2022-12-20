@@ -5,5 +5,6 @@ lanzar una excepción que indique esta situación. Valore la posibilidad de real
 comprobaciones a nivel de constructor.
 
 Este problema esta realizado por:
-*Laura Fernández del Moral
-*Javier González  
+* Laura Fernández del Moral
+
+* Javier González  
