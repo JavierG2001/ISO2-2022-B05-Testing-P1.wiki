@@ -1,5 +1,8 @@
 ## 1) CÓDIGO CORRESPONDIENTE AL MÉTODO
-![captura bisiesto testing](https://user-images.githubusercontent.com/114874012/208864030-610f3d80-6350-42ea-b296-aabcec09a935.PNG)
+![captura bisiesto testing1](https://user-images.githubusercontent.com/114874012/208985195-df1bf93c-c8e6-4536-b39f-60482bbaf20a.PNG)
+![caputa bisiesto 2](https://user-images.githubusercontent.com/114874012/208985222-67ce7218-51c6-4783-8f31-c3d8ac30ed04.PNG)
+![captura bisiesto 3](https://user-images.githubusercontent.com/114874012/208985234-591b9a2f-1918-4bbb-bd13-9aa35b71143e.PNG)
+
 
 ## 2) IDENTIFICACIÓN DE LAS VARIABLES QUE SE DEBEN TENER EN CUENTA PARA PROBAR EL MÉTODO DE INTERÉS
 
