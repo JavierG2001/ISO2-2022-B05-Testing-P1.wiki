@@ -1,6 +1,5 @@
 ## 1) CÓDIGO CORRESPONDIENTE AL MÉTODO
-
-![image](![captura bisiesto testing](https://user-images.githubusercontent.com/114874012/208864030-610f3d80-6350-42ea-b296-aabcec09a935.PNG))
+![captura bisiesto testing](https://user-images.githubusercontent.com/114874012/208864030-610f3d80-6350-42ea-b296-aabcec09a935.PNG)
 
 ## 2) IDENTIFICACIÓN DE LAS VARIABLES QUE SE DEBEN TENER EN CUENTA PARA PROBAR EL MÉTODO DE INTERÉS
 
@@ -174,6 +173,8 @@ Segunda decisión
 
 Tercera decisión
 ![image](https://user-images.githubusercontent.com/92792838/208781367-16d69e1f-4a01-46ff-9077-fb9b2f7dd305.png)
+
+Podemos apreciar como se satisface la cobertura MC/DC en todas las decisiones, ya que en todas ellas hay al menos una combinación, en el que el valor de todas las variables es determinante para cambiar el resultado final.
 
 ## 9) COMENTE LOS RESULTADOS DEL NÚMERO DE LOS CASOS DE PRUEBAS CONSEGUIDOS EN LOS APARTADOS 4, 5 Y 6 ¿QUÉ PODRÍA DECIRSE ALGO DE LA COBERTURA ALCANZADA?
 
