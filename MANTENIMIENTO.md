@@ -66,4 +66,20 @@ Antes:
 Después:
 Las advertencias anteriormente mostradas han desaparecido
 
+### Issue 4
+Antes:
+![image](https://user-images.githubusercontent.com/92792838/209174155-5d0a1b08-56aa-4c61-a573-82267a2e41d7.png)
+![image](https://user-images.githubusercontent.com/92792838/209175222-89b32d47-035f-4d8f-a42e-589a94fdba0e.png)
+
+Después: Los errores han desaparecido.
+
+### Issue 5
+Antes:
+![image](https://user-images.githubusercontent.com/92792838/209176478-2a429128-a6e5-4d27-a0da-e5bdfa740274.png)
+![image](https://user-images.githubusercontent.com/92792838/209176765-8b6717da-4bea-4c6c-ad6d-7e5e6923eeac.png)
+![image](https://user-images.githubusercontent.com/92792838/209176853-f93320f2-8119-41b1-8ef2-cb8d14520cd5.png)
+
+Después: 
+Los errores han desaparecido.
+
 ## 10. Comparativa entre el estado inicial y final.
