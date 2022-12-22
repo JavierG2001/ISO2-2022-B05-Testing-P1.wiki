@@ -181,4 +181,8 @@ Podemos apreciar como se satisface la cobertura MC/DC en todas las decisiones, y
 
 ## 9) COMENTE LOS RESULTADOS DEL NÚMERO DE LOS CASOS DE PRUEBAS CONSEGUIDOS EN LOS APARTADOS 4, 5 Y 6 ¿QUÉ PODRÍA DECIRSE ALGO DE LA COBERTURA ALCANZADA?
 
+Como comentamos anteriormente se podrían realizar alrededor de 14.600 casos distintos con los valores asignados. 
+Al ser imposible realizar esos numerosos casos, llevamos al cabo la cobertura each use y pairwise, para conseguir un análisis de los resultados con los datos asignados.
+Estos tipos de cobertura no son del todo fiable aunque contengan menos casos, pero realizar los 14.600 casos no nos asegurarían que no se produjeran numerosos fallos.
+
 
