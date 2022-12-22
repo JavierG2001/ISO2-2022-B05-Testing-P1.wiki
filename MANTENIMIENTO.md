@@ -6,28 +6,43 @@ Tras la ejecución y consulta de los análisis generados por las herramientas PM
 Se ha detectado que se podrían realizar las siguientes modificaciones correctivas
 #### 1. Al no estar declaradas como final ambas clases, se puede heredar de estas y sobreescribir sus métodos, sin haber una documentación correcta de cómo hacerlo de modo seguro.
 #### 2. Asignar los números mágicos (valores numéricos literales) a nuevas variables
-#### 3. Cambio en la asignación sucesiva sin uso intermedio de la variable "bisiesto" en el método es_bisiesto()
+#### 3. Cambio en la asignación sucesiva sin uso intermedio de la variable "bisiesto" en el método es_bisiesto() **RECHAZAR**
+#### 4. Poner llaves en todas las sentencias if y else, aunque contengan una única línea de código **RECHAZAR**
+#### 5.introducir espacios en blanco entre carácteres como "," o "=="
+#### 6. Asignar los números mágicos (valores numéricos literales) a nuevas variables, en método es_bisiesto()
 
-### acciones preventivas
-#### 1.Renombrar el nombre del paquete, utilizando caracteres estándar como ^[a-z]+(.[a-z][a-z0-9])$
+### acciones perfectivas
+#### 1.Renombrar el nombre del paquete, utilizando caracteres estándar como ^[a-z]+(.[a-z][a-z0-9])$ **RECHAZAR**
 #### 2.Acortar líneas con una longitud superior a 80 caracteres, como sería el caso de la línea 17.
 #### 3.Renombrar el método es_bisiesto(), para evitar que tenga el carácter "_"
-#### 4.Documentar las clases y métodos del proyecto.
-#### 5.introducir espacios en blanco entre carácteres como "," o "=="
+#### 4.Documentar las clases y métodos del proyecto. **RECHAZAR**
+#### 5.Emplear modificador **final** cuando se nos aconseje.
 
 ## 2. Análisis exploratorio del impacto de cada uno de los posibles cambios.
+Los cambios correctivos, son los más importantes y con mayor impacto, ya que nos permiten optimizar el código para poder evitar futuros errores.
+Mientras que los cambios preventivos, nos van a permitir obtener un código más limpio, lo cual permitirá que este sea más legible y por consecuente,
+su grado de mantenibilidad aumentará considerablemente.
 
 ## 3. Criterio de prioridad para determinar el orden en el que deben abordarse los cambios.
+Se ha decidido, que los cambios correctivos y aquellos que puedan prevenir al programador y/o desarrollador, de cometer defectos que puedan ocasionar fallos en el programa. Posteriormente se tomarán en cuenta, aquellas modificaciones que permitan optimizar el código, para que este quede más limpio y legible y eso aleje la posibilidad de introducir nuevos defectos en este.
 
 ## 4. Análisis de viabilidad de los posibles cambios.
+Se ha rechazado realizar el cambio relacionado a la asignación de la variable bisiesto, ya que la solución a esto, sería incorporar múltiples return en el método es_bisiesto(), lo cual como ya es sabido, no es una buena práctica de programación, que solo perjudicaría a nuestro código.
+También se rechaza el incorporar las llaves a los if de una linea de código, ya que esto supone una mayor claridad y compactación del código.
+
+Por otro lado, se rechaza cambiar el nombre del paquete, ya que esto iría en contra de la nomenclatura usada en el desarrollo del proyecto. Así cómo documentar las clases y métodos, dado que son tan triviales que esto no aportaría nada y solo nos restaría tiempo.
 
 ## 5. Asignación a cada desarrollador de las tareas que suponen los cambios previstos.
+Javier González se encargará de los cambios correctivos, mientras que Laura Fernández se hará responsable de los cambios perfectivos.
 
 ## 6. Plan de mantenimiento.
+De acorde a lo anteriormente dicho, se harán primero los cambios correctivos y luego los perfectivos
 
 ## 7. Aprobación del plan de mantenimiento.
+El plan de mantenimiento ha sido aprobado el 22/12/2022
 
 ## 8. Informe de ejecución del plan de mantenimiento.
+Se ha creado una rama llamada mantenimiento la cual contiene otras ramas denominadas issues las cuales contienen el antes y después de los cambios realizados.
 
 ## 9. Valoración del resultado de los cambios.
 
