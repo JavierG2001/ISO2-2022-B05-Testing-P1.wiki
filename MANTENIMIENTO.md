@@ -56,6 +56,7 @@ Las advertencias anteriormente mostradas han desaparecido
 Antes:
 ![antes cambio magic number](https://user-images.githubusercontent.com/114874012/209133887-b938a87e-e9aa-44ec-a7b5-6dcd37ab7343.PNG)
 Después:
+
 ![despues magic numbers](https://user-images.githubusercontent.com/114874012/209133930-156a0f9b-70ce-4e85-a828-8536ffcc5f7f.PNG)
 
 ### Issue 3
