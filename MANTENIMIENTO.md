@@ -12,7 +12,8 @@ Se ha detectado que se podrían realizar las siguientes modificaciones correctiv
 #### 1.Renombrar el nombre del paquete, utilizando caracteres estándar como ^[a-z]+(.[a-z][a-z0-9])$
 #### 2.Acortar líneas con una longitud superior a 80 caracteres, como sería el caso de la línea 17.
 #### 3.Renombrar el método es_bisiesto(), para evitar que tenga el carácter "_"
-#### 4.Documentar las clases y métodos del proyecto
+#### 4.Documentar las clases y métodos del proyecto.
+#### 5.introducir espacios en blanco entre carácteres como "," o "=="
 
 ## 2. Análisis exploratorio del impacto de cada uno de los posibles cambios.
 
