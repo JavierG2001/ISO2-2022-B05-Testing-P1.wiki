@@ -83,3 +83,12 @@ Después:
 Los errores han desaparecido.
 
 ## 10. Comparativa entre el estado inicial y final.
+Tras realizar los cambios como La no declaración como final de ambas clases, asignar números mágicos, la introducción de espacios en blanco...
+Ya que no fueron rechazados hemos conseguido disminuir el número de errores.
+Antes:
+![image](https://user-images.githubusercontent.com/92792838/209179597-323fdb07-1fd3-4b69-aa24-10f541404f4b.png)
+Después:
+![image](https://user-images.githubusercontent.com/92792838/209178836-3d264a78-543a-45f5-b11b-0ffbde0cab84.png)
+
+Respecto a la checkstyle, conseguimos reducir una gran parte de los errores.
+
