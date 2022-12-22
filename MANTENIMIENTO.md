@@ -52,13 +52,13 @@ Antes:
 Después:
 Las advertencias anteriormente mostradas han desaparecido
 
-## Issue 2
+### Issue 2
 Antes:
 ![antes cambio magic number](https://user-images.githubusercontent.com/114874012/209133887-b938a87e-e9aa-44ec-a7b5-6dcd37ab7343.PNG)
 Después:
 ![despues magic numbers](https://user-images.githubusercontent.com/114874012/209133930-156a0f9b-70ce-4e85-a828-8536ffcc5f7f.PNG)
 
-## Issue 3
+### Issue 3
 Antes:
 ![antes cambio espacios1](https://user-images.githubusercontent.com/114874012/209134026-92d026e0-14de-4ed9-9813-9fa0e66452ab.PNG)
 ![antes cambio espacios2](https://user-images.githubusercontent.com/114874012/209134033-62a54749-8df9-4d12-a2ab-0d4d9c10c266.PNG)
