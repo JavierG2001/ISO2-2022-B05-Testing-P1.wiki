@@ -45,5 +45,24 @@ El plan de mantenimiento ha sido aprobado el 22/12/2022
 Se ha creado una rama llamada mantenimiento la cual contiene otras ramas denominadas issues las cuales contienen el antes y después de los cambios realizados.
 
 ## 9. Valoración del resultado de los cambios.
+### Issue 1
+Antes:
+![antes cambio final clase1](https://user-images.githubusercontent.com/114874012/209133725-0a83fb71-43a4-4f74-9cea-ab2367efbcc3.PNG)
+![antes cambio final clase2](https://user-images.githubusercontent.com/114874012/209133741-c4a824af-3e2a-4cad-af2f-f7f6d3411538.PNG)
+Después:
+Las advertencias anteriormente mostradas han desaparecido
+
+## Issue 2
+Antes:
+![antes cambio magic number](https://user-images.githubusercontent.com/114874012/209133887-b938a87e-e9aa-44ec-a7b5-6dcd37ab7343.PNG)
+Después:
+![despues magic numbers](https://user-images.githubusercontent.com/114874012/209133930-156a0f9b-70ce-4e85-a828-8536ffcc5f7f.PNG)
+
+## Issue 3
+Antes:
+![antes cambio espacios1](https://user-images.githubusercontent.com/114874012/209134026-92d026e0-14de-4ed9-9813-9fa0e66452ab.PNG)
+![antes cambio espacios2](https://user-images.githubusercontent.com/114874012/209134033-62a54749-8df9-4d12-a2ab-0d4d9c10c266.PNG)
+Después:
+Las advertencias anteriormente mostradas han desaparecido
 
 ## 10. Comparativa entre el estado inicial y final.
